@@ -1,0 +1,134 @@
+[
+  {
+    "id": "ui-kit-dark-mode",
+    "name": "Dark Mode Mastery UI Kit",
+    "price": 2499,
+    "category": "UI Kits",
+    "tag": "Bestseller",
+    "description": "A fully comprehensive Neo-Brutalist dark mode UI kit for Figma. Includes over 120 components with strict 2px borders and absolute black (#000000) shadows.",
+    "features": ["120+ Micro-components", "Variable Typography", "Light/Dark Variables", "Auto-layout v5 ready"],
+    "rating": 5,
+    "sales": "1200"
+  },
+  {
+    "id": "code-snippet-animate",
+    "name": "Snappy Framer Physics",
+    "price": 1199,
+    "category": "Code Snippets",
+    "tag": "Trending",
+    "description": "React hooks and Framer Motion configurations to perfectly replicate the 'physical push' feeling of Neo-Brutalist interactions without the floaty spring effect.",
+    "features": ["React hooks ready", "Zero dependencies (except Framer Motion)", "Cubic Bezier tweaks"],
+    "rating": 4.9,
+    "sales": "850"
+  },
+  {
+    "id": "notion-template-freelance",
+    "name": "The Freelance OS",
+    "price": 3749,
+    "category": "Templates",
+    "tag": "Essential",
+    "description": "Organize your agency with this absolute unit of a template. High contrast, brutal styling, and built specifically for people who hate soft aesthetics.",
+    "features": ["Client CRM", "Invoicing System", "Task Kanban", "Finance Tracker"],
+    "rating": 5,
+    "sales": "2300"
+  },
+  {
+    "id": "icon-pack-geometric",
+    "name": "Geometric Essentials Icons",
+    "price": 0,
+    "category": "Icons",
+    "tag": "Free",
+    "description": "300+ pixel-perfect SVG icons strictly built on a 16x16 grid with 2px constant stroke widths. No rounded caps.",
+    "features": ["300+ SVGs", "Figma file included", "React component map"],
+    "rating": 4.8,
+    "sales": "420"
+  },
+  {
+    "id": "ui-kit-wireframe",
+    "name": "Lo-Fi Wireframe System",
+    "price": 0,
+    "category": "UI Kits",
+    "tag": "Free",
+    "description": "Start your projects right. A stark black and white wireframing kit that forces you to focus on layout before getting distracted by colors.",
+    "features": ["Basic Layout blocks", "Navigation grids", "Typography scale"],
+    "rating": 4.5,
+    "sales": "15000"
+  },
+  {
+    "id": "code-snippet-grid",
+    "name": "CSS Bento Grid System",
+    "price": 829,
+    "category": "Code Snippets",
+    "tag": "Pro",
+    "description": "Forget flexbox nightmares. A plug-and-play CSS Grid snippet for creating perfect, responsive, asymmetrical Bento layouts.",
+    "features": ["Vanilla CSS", "Tailwind map optional", "Responsive breakpoints"],
+    "rating": 5,
+    "sales": "2100"
+  },
+  {
+    "id": "code-snippet-scroll",
+    "name": "Scroll Reveal Animation Kit",
+    "price": 0,
+    "category": "Code Snippets",
+    "tag": "Free",
+    "description": "12 ready-to-use scroll reveal animations using Intersection Observer. Zero dependencies. Fade, slide, stagger, and more.",
+    "features": ["12 animation presets", "Intersection Observer", "Vanilla JS + React"],
+    "rating": 4.7,
+    "sales": "8400"
+  },
+  {
+    "id": "figma-design-system",
+    "name": "Figma Component System",
+    "price": 1999,
+    "category": "UI Kits",
+    "tag": "New",
+    "description": "A production-ready Figma design system with 200+ components, tokens, auto-layout v5, and a built-in dark/light variable system.",
+    "features": ["200+ components", "Design tokens", "Auto-layout v5", "Dark/light modes"],
+    "rating": 4.9,
+    "sales": "630"
+  },
+  {
+    "id": "notion-dashboard-pro",
+    "name": "Creator Dashboard Notion",
+    "price": 0,
+    "category": "Templates",
+    "tag": "Free",
+    "description": "A sleek dark Notion dashboard for tracking projects, income, and social growth. Built for creators and indie hackers.",
+    "features": ["Income tracker", "Social KPI board", "Project pipeline"],
+    "rating": 4.6,
+    "sales": "11200"
+  },
+  {
+    "id": "motion-typography",
+    "name": "Motion Typography Pack",
+    "price": 999,
+    "category": "Code Snippets",
+    "tag": "Trending",
+    "description": "Animated text effects ready for React. Split text, glitch, typewriter, word scramble — all GPU-accelerated with no layout shift.",
+    "features": ["6 text effects", "React + Framer Motion", "No layout shift"],
+    "rating": 4.8,
+    "sales": "1750"
+  },
+  {
+    "id": "svg-icon-animator",
+    "name": "SVG Icon Animator",
+    "price": 0,
+    "category": "Icons",
+    "tag": "Free",
+    "description": "40 animated SVG icons that play on hover or on mount. Perfectly tuned stroke animations for Neo-Brutalist UIs.",
+    "features": ["40 animated icons", "CSS stroke animations", "React-ready"],
+    "rating": 4.5,
+    "sales": "5600"
+  },
+  {
+    "id": "landing-page-kit",
+    "name": "Neo-Brutalist Landing Kit",
+    "price": 2999,
+    "category": "Templates",
+    "tag": "Pro",
+    "description": "Ship in a weekend. A full React landing page with 8 sections — hero, features, pricing, FAQ, and more. Fully animated.",
+    "features": ["8 page sections", "Framer Motion animations", "Mobile responsive", "One-click deploy"],
+    "rating": 5,
+    "sales": "940"
+  }
+]
