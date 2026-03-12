@@ -56,7 +56,14 @@ const Footer = () => {
       }}>
         {/* Col 1 */}
         <div>
-          <h2 style={{ fontSize: '2rem', marginBottom: '1rem' }}>ZEROBLUR.</h2>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '1rem' }}>
+            <img 
+              src="/ZeroBlur.png" 
+              alt="ZeroBlur" 
+              style={{ width: '32px', height: '32px', objectFit: 'contain' }} 
+            />
+            <h2 style={{ fontSize: '2rem' }}>ZEROBLUR.</h2>
+          </div>
           <p style={{ color: 'var(--sage)', fontSize: '0.875rem' }}>High contrast. Stark shapes. Tactical interactions.</p>
         </div>
         

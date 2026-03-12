@@ -37,7 +37,12 @@ const Navigation = () => {
         padding: '0 clamp(1rem, 3vw, 2rem)', height: '72px',
       }}>
         {/* Logo */}
-        <Link to="/" style={{ display: 'flex', alignItems: 'center' }}>
+        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+          <img 
+            src="/ZeroBlur.png" 
+            alt="ZeroBlur" 
+            style={{ width: '28px', height: '28px', objectFit: 'contain' }} 
+          />
           <span style={{ fontFamily: 'var(--font-heading)', fontWeight: 900, fontSize: '1.25rem', letterSpacing: '-0.05em' }}>
             ZEROBLUR.
           </span>
