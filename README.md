@@ -3,8 +3,6 @@
 
 ZeroBlur is a high-contrast, strictly geometric digital assets marketplace built for creators who hate "soft" aesthetics. No rounded caps. No soft shadows. Just tactical interactions and bold design.
 
-![ZeroBlur Preview](https://raw.githubusercontent.com/anrix05/ZeroBlur/main/public/preview.png) *(Note: Add your own preview image here)*
-
 ## ✦ Features
 
 - **Neo-Brutalist UI**: Built with a custom design system featuring Cabinet Grotesk, Satoshi, 2px borders, and hard #000 shadows.
